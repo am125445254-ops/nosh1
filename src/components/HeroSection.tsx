@@ -44,18 +44,18 @@ export function HeroSection({ onShopNow, onWholesale }: HeroSectionProps) {
             >
               verified
             </span>
-            <span className="font-label text-[11px] sm:text-label-sm text-secondary leading-snug">
+            <span className="font-label text-[11px] sm:text-label-sm text-secondary leading-relaxed">
               هر لحظه، یک طعم تازه — ضمانت اصالت کالا
             </span>
           </div>
 
-          <h1 className="font-display text-[26px] leading-[38px] font-black sm:text-display-lg-mobile md:text-display-lg text-primary text-balance">
+          <h1 className="font-display text-[26px] leading-[44px] font-black sm:text-display-lg-mobile sm:leading-[50px] md:text-display-lg md:leading-[76px] text-primary text-balance">
             دنیایی از <span className="text-accent">طعم‌های جذاب</span>
             <br />
             از نوشیدنی‌های گرم تا خنک‌ترین طعم‌ها
           </h1>
 
-          <p className="font-body text-body-md sm:text-body-lg text-on-surface-variant text-pretty max-w-prose">
+          <p className="font-body text-body-md leading-[28px] sm:text-body-lg sm:leading-[32px] text-on-surface-variant text-pretty max-w-prose">
             در نوشینو، بهترین نوشیدنی‌ها را از برندهای محبوب با قیمت مناسب، بسته‌بندی استاندارد و
             ارسال سریع در سراسر ایران تهیه کنید.
           </p>

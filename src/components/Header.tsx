@@ -78,7 +78,7 @@ export function Header({
               strokeLinecap="round"
             />
           </svg>
-          <div className="flex flex-col leading-tight">
+          <div className="flex flex-col leading-snug gap-0.5">
             <span className="font-title text-[15px] sm:text-title-md text-primary tracking-tight whitespace-nowrap">
               نوشینو
             </span>

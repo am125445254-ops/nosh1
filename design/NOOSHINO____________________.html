@@ -1,0 +1,834 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOOSHINO | نوشینو — فروشگاه تخصصی نوشیدنی</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1aa9d6fae9eee891===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#493329',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EDE3D8',
+        'on-primary-container': '#29170E',
+        'secondary': '#6B4938',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D7C3AD',
+        'on-secondary-container': '#2E1508',
+        'tertiary': '#A88B72',
+        'on-tertiary': '#291807',
+        'surface': '#F8F5F0',
+        'on-surface': '#29170E',
+        'on-surface-variant': '#594137',
+        'surface-container-low': '#EDE3D8',
+        'surface-container': '#E5D8CA',
+        'surface-container-high': '#D7C3AD',
+        'outline': '#A88B72',
+        'outline-variant': '#D7C3AD',
+        'warm-white': '#F8F5F0',
+        'cream': '#EDE3D8',
+        'beige': '#D7C3AD',
+        'light-brown': '#A88B72',
+        'chocolate-brown': '#6B4938',
+        'dark-brown': '#493329',
+        'success': '#2E6B47',
+        'on-success': '#FFFFFF',
+        'warning': '#9A6715',
+        'on-warning': '#FFFFFF',
+        'error': '#A93834',
+        'on-error': '#FFFFFF',
+        'accent': '#BF3A2B',
+        'on-accent': '#FFFFFF',
+        'accent-hover': '#9E2F23',
+        'accent-soft': '#FBEAE7',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '62px', letterSpacing: '0px', fontWeight: '900' }],
+        'display-lg-mobile': ['30px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '900' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'hero-float': '4000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'hero-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'hero-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    @keyframes heroFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    .hero-float {
+      animation: heroFloat 4.5s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-float { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Sticky Floating Pill Header -->
+  <div class="sticky top-4 z-40 w-full px-gutter-lg">
+    <header class="max-w-7xl mx-auto rounded-full bg-surface-container-low border border-secondary px-gutter-lg py-2.5 flex items-center justify-between gap-gutter-md shadow-sm">
+      <!-- Brand Logo (Right in RTL) -->
+      <a href="#hero" class="flex items-center gap-gutter-sm shrink-0 group">
+        <svg class="w-10 h-10 text-primary transition-transform duration-state-change group-hover:scale-105" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#493329"></circle>
+          <path d="M16 20C16 17.7909 17.7909 16 20 16H28C30.2091 16 32 17.7909 32 20V26C32 30.4183 28.4183 34 24 34C19.5817 34 16 30.4183 16 26V20Z" fill="#EDE3D8"></path>
+          <path d="M32 20H34C35.6569 20 37 21.3431 37 23C37 24.6569 35.6569 26 34 26H32" stroke="#EDE3D8" stroke-width="2.5" stroke-linecap="round"></path>
+          <path d="M21 12C21 10.5 22.5 9.5 22.5 8M26.5 12C26.5 10.5 28 9.5 28 8" stroke="#D7C3AD" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <div class="flex flex-col leading-tight">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-primary tracking-tight">نوشینو</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary">NOOSHINO</span>
+        </div>
+      </a>
+
+      <!-- Center Navigation -->
+      <nav aria-label="منوی اصلی" class="hidden md:flex items-center gap-gutter-sm">
+        <a href="#hero" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-lg">خانه</span>
+        </a>
+        <a href="#products" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+          <span data-design-text-token="label-lg">فروشگاه</span>
+        </a>
+        <a href="#wholesale" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+          <span data-design-text-token="label-lg">پرداخت و سفارش</span>
+        </a>
+        <a href="#articles" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">article</span>
+          <span data-design-text-token="label-lg">وبلاگ</span>
+        </a>
+      </nav>
+
+      <!-- Left Actions: Account & Cart -->
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="حساب کاربری" onclick="toggleAuthModal(true)" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary transition-colors duration-state-change hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        </button>
+
+        <button type="button" aria-label="سبد خرید" onclick="toggleCart(true)" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary transition-colors duration-state-change hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <!-- COMPONENT: badge-numeric -->
+          <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute -top-1 -left-1 inline-flex items-center justify-center min-w-[20px] h-5 px-1 rounded-full bg-accent text-on-accent font-label text-label-sm tabular-nums">
+            <span data-design-text-token="label-sm" id="cart-count-text">۲</span>
+          </span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <main class="flex-1">
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative overflow-hidden bg-surface-container-low/70 pt-10 pb-16">
+      <!-- Subtle Decorative Coffee Bean Line Pattern -->
+      <svg class="absolute inset-0 w-full h-full opacity-10 pointer-events-none" aria-hidden="true">
+        <defs>
+          <pattern id="coffee-pattern" width="120" height="120" patternUnits="userSpaceOnUse">
+            <ellipse cx="30" cy="30" rx="10" ry="14" transform="rotate(25 30 30)" fill="none" stroke="#6B4938" stroke-width="1.5"></ellipse>
+            <path d="M26 18C29 25 31 35 34 42" stroke="#6B4938" stroke-width="1.2" fill="none"></path>
+            <circle cx="90" cy="80" r="11" fill="none" stroke="#A88B72" stroke-width="1.5"></circle>
+            <path d="M84 80H96" stroke="#A88B72" stroke-width="1.2"></path>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#coffee-pattern)"></rect>
+      </svg>
+
+      <div class="relative max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+        <!-- Right Column: Headline, Description, CTAs -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg text-right">
+          <div class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-1.5 rounded-full bg-surface border border-outline-variant">
+            <span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">هر لحظه، یک طعم تازه — ضمانت اصالت کالا</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-primary text-balance">
+            دنیایی از <span class="text-accent">طعم‌های جذاب</span>
+            <br>
+            از نوشیدنی‌های گرم تا خنک‌ترین طعم‌ها
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+            در نوشینو، بهترین نوشیدنی‌ها را از برندهای محبوب با قیمت مناسب، بسته‌بندی استاندارد و ارسال سریع در سراسر ایران تهیه کنید.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <!-- COMPONENT: button-primary -->
+            <a href="#products" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-accent text-on-accent font-label text-label-lg transition-colors duration-state-change hover:bg-accent-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <span data-design-text-token="label-lg">مشاهده و خرید محصولات</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#wholesale" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-warm-white border border-secondary text-primary font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-lg">سفارش عمده محصولات</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Left Column: Circular Beige Backdrop + Floating Product Composition -->
+        <div class="lg:col-span-6 flex items-center justify-center">
+          <div class="relative w-80 h-80 sm:w-[420px] sm:h-[420px] rounded-full bg-surface-container-high ring-4 ring-accent/20 flex items-center justify-center p-gutter-lg shadow-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1bPsy5ggKlLmAtD_uBBGQlawEXxwU8RTOxnilYrc8EO2LmCm-_k4nQL233Yydc6RysOT_-DSUvTuGinwV5MfS94_N1271qUKGWXsit4it4LP0dNurilRQ7_vXRkVHYBEA8SmsQdn616iFtKX8FeRYn9lBBoN4eb8W10THYhXpUmwjfeeT0BJVVnQ7a3RFrzGXVT1c6HlttilvY0jdjsRZNCBiIwjNG6vCGcEynK2P0foeCwksoYU" alt="ترکیب محصولات منتخب نوشینو شامل قهوه گلد، کاپوچینو و اسپرسو" class="w-full h-full object-cover rounded-full hero-float shadow-md" data-stitch-original-src="88bfc60e167a9080===../../images/hero_beverages.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Showcase -->
+    <section id="categories" class="max-w-7xl mx-auto px-gutter-lg py-section">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary">دسته‌بندی‌های تخصصی نوشینو</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">انتخاب سریع بر اساس نوع نوشیدنی مورد علاقه شما</p>
+        </div>
+        <a href="#products" class="font-label text-label-lg text-accent hover:text-accent-hover inline-flex items-center gap-gutter-xs">
+          <span data-design-text-token="label-lg">مشاهده همه</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Category 1: Hot Drinks -->
+        <!-- COMPONENT: card-interactive -->
+        <button type="button" onclick="filterProducts(&#39;hot&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-right h-full bg-warm-white border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-surface-enter hover:-translate-y-1 hover:shadow-md">
+          <div class="w-full h-48 rounded-lg overflow-hidden bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCF-t9qm84vzaCPtNlo3fHp0lxj5goSGXqNCJ9kL8Hjrb4bHx8SqaLWvYFo6K4RmofIxRIIHQjnLi-MIVH9wgm1COchbq_vquaBmJgEgghxWyB12UXwKO9OXxXa-AwZllC7LdiINN7X5zv-qfDM2RSz3FG-9AAeiImG5C286l-kLUCv3DFXnR2cRDLahWC0gZ765Rd4lVMq61Fgzl88HEEC_sgb3s28Fdt1FIayDbimqokl3vNaaOk" alt="نوشیدنی‌های گرم نوشینو" class="w-full h-full object-cover" data-stitch-original-src="2bd4c320e9d9bc21===../../images/cat_hot_drinks.jpg">
+          </div>
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">نوشیدنی‌های گرم</h3>
+            <span class="material-symbols-outlined text-accent bg-accent-soft p-1.5 rounded-full" aria-hidden="true">local_cafe</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">
+            کاپوچینو، نسکافه گلد، قهوه فوری، هات‌چاکلت، لاته، موکا و کافی‌میکس
+          </p>
+        </button>
+
+        <!-- Category 2: Cold Drinks -->
+        <button type="button" onclick="filterProducts(&#39;cold&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-right h-full bg-warm-white border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-surface-enter hover:-translate-y-1 hover:shadow-md">
+          <div class="w-full h-48 rounded-lg overflow-hidden bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMudekmU-2wQxqWbKWoPG_Q5qLiLg5NJnmrxTdYmn4w6VbvHEWRBBWQy_0MQKtg7_XrHtimV7hEk1XRgtLPAYOoe4mfkFD6rGeOC9tiaUwEeCzYNDK80Sk22rkCidp_JKpashAaYUJKQYswxCVXXZIKp1QVPuyGG5pPMsRlkYuxfYLG_0PA1KQtO3fuMAHVm_V1laLcxMnKjh3z3_nOPMNRDALfIMK2Ulynb-kEXZN_AD1lg2MJ2e3pg" alt="نوشیدنی‌های سرد نوشینو" class="w-full h-full object-cover" data-stitch-original-src="09c0a4d614a26d00===../../images/cat_cold_drinks.jpg">
+          </div>
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">نوشیدنی‌های سرد</h3>
+            <span class="material-symbols-outlined text-accent bg-accent-soft p-1.5 rounded-full" aria-hidden="true">ac_unit</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">
+            آیس‌کافی، آیس‌کاپوچینو، قهوه سرد آماده، نوشیدنی‌های میوه‌ای و خنک
+          </p>
+        </button>
+
+        <!-- Category 3: Energy Drinks -->
+        <button type="button" onclick="filterProducts(&#39;energy&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-right h-full bg-warm-white border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md transition-transform duration-surface-enter hover:-translate-y-1 hover:shadow-md">
+          <div class="w-full h-48 rounded-lg overflow-hidden bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCws75XfIocOHbrkFLSkL8cH4GQh9BKRdYnzlsv4hH6mbyPhblT_lr_4gYnSFNXO9bkqtcZEtb7PUXRKnBYLCtaeNWEdZ7OxD3XZ9aIB37KTYwMxGIUeWENapyjTTXH6h6BNIpoHgoFqitPQSGnBUqXHj719E6sXPJzjH-SjQuuYioRmo2TWMuXBLdRE1tqkJ7BiGmQxhWacFy-1cZbduigOEDX_Z1QFMr1kbNN2n0ttGTm9leRcymoBUWp" alt="نوشیدنی‌های انرژی‌زا نوشینو" class="w-full h-full object-cover" data-stitch-original-src="0056e7b9966cc1aa===../../images/cat_energy_drinks.jpg">
+          </div>
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">نوشیدنی‌های انرژی‌زا</h3>
+            <span class="material-symbols-outlined text-accent bg-accent-soft p-1.5 rounded-full" aria-hidden="true">bolt</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">
+            ردبول، هایپ، طعم‌های متنوع انرژی‌زا و بسته‌های چندتایی اقتصادی
+          </p>
+        </button>
+      </div>
+    </section>
+
+    <!-- Product Showcase (Best Sellers, Special Offers, Discounted) -->
+    <section id="products" class="bg-surface-container-low/50 py-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary">منتخب محصولات نوشینو</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">جدیدترین، پرفروش‌ترین و پیشنهادهای ویژه با تخفیف اختصاصی</p>
+          </div>
+
+          <!-- Filter Pills -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="فیلتر محصولات">
+            <button type="button" onclick="filterProducts(&#39;all&#39;)" data-filter="all" class="filter-tab px-gutter-md py-2 rounded-full bg-accent text-on-accent font-label text-label-lg transition-colors duration-state-change">همه</button>
+            <button type="button" onclick="filterProducts(&#39;hot&#39;)" data-filter="hot" class="filter-tab px-gutter-md py-2 rounded-full bg-warm-white border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container">نوشیدنی گرم</button>
+            <button type="button" onclick="filterProducts(&#39;cold&#39;)" data-filter="cold" class="filter-tab px-gutter-md py-2 rounded-full bg-warm-white border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container">نوشیدنی سرد</button>
+            <button type="button" onclick="filterProducts(&#39;energy&#39;)" data-filter="energy" class="filter-tab px-gutter-md py-2 rounded-full bg-warm-white border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container">انرژی‌زا</button>
+            <button type="button" onclick="filterProducts(&#39;discount&#39;)" data-filter="discount" class="filter-tab px-gutter-md py-2 rounded-full bg-warm-white border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container">تخفیف‌دار</button>
+          </div>
+        </div>
+
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Products rendered cleanly via JS from canonical data -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Brands Strip -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-section">
+      <div class="text-center mb-gutter-xl">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">برندهای محبوب در نوشینو</h2>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md items-stretch">
+        <div class="bg-warm-white border border-outline-variant rounded-xl py-gutter-lg px-gutter-md flex items-center justify-center font-title text-title-md text-primary">NESCAFÉ</div>
+        <div class="bg-warm-white border border-outline-variant rounded-xl py-gutter-lg px-gutter-md flex items-center justify-center font-title text-title-md text-primary">TORABIKA</div>
+        <div class="bg-warm-white border border-outline-variant rounded-xl py-gutter-lg px-gutter-md flex items-center justify-center font-title text-title-md text-primary">Red Bull</div>
+        <div class="bg-warm-white border border-outline-variant rounded-xl py-gutter-lg px-gutter-md flex items-center justify-center font-title text-title-md text-primary">HYPE</div>
+        <div class="bg-warm-white border border-outline-variant rounded-xl py-gutter-lg px-gutter-md flex items-center justify-center font-title text-title-md text-primary">Swiss Miss</div>
+        <div class="bg-warm-white border border-outline-variant rounded-xl py-gutter-lg px-gutter-md flex items-center justify-center font-title text-title-md text-primary">LAVAZZA</div>
+      </div>
+    </section>
+
+    <!-- Wholesale Banner -->
+    <section id="wholesale" class="max-w-7xl mx-auto px-gutter-lg pb-section">
+      <div class="bg-surface-container-low border border-outline-variant rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+        <div class="lg:col-span-6 p-gutter-xl flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-sm" class="self-start px-gutter-md py-1 rounded-full bg-accent-soft text-accent font-label text-label-sm">فروش عمده و سازمانی</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary text-balance">تامین عمده نوشیدنی برای کافه‌ها، شرکت‌ها و فروشگاه‌ها</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            قیمت رقابتی همکار، ارسال مستقیم از انبار مرکزی، فاکتور رسمی و امکان ثبت درخواست استعلام قیمت اختصاصی در کمتر از ۲ دقیقه.
+          </p>
+          <div class="pt-gutter-xs">
+            <button type="button" onclick="toggleWholesaleModal(true)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-accent text-on-accent font-label text-label-lg transition-colors duration-state-change hover:bg-accent-hover">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+              <span data-design-text-token="label-lg">ثبت درخواست قیمت عمده</span>
+            </button>
+          </div>
+        </div>
+        <div class="lg:col-span-6 h-72 lg:h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3VVhl-nktL9yFuIXYPH2K7Ok1063iiyF1Bq3qTfx2gfxpaWxLIqBiBUM4O0hW4yAj6b1OSHehkvUlU82_dJJjaL928S4-oCBp8TnGF_KwZjuOjt6lFteOjeBSFeqXTqMO1xrlSMVC6SOiww8-F6GTg5yfS_gcFRJ4eqPUR-7ibjgObzHtS8h5cLwAsvExiT9yUxEHf0WDix3KJIVpIJyWoM5MQZR5NqdCe1kNzXdWlq_IYu-Ss1SXiQ" alt="سفارش عمده نوشیدنی در نوشینو" class="w-full h-full object-cover" data-stitch-original-src="0a24a23a209dd106===../../images/banner_wholesale.jpg">
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews & Brewing Articles -->
+    <section id="articles" class="max-w-7xl mx-auto px-gutter-lg pb-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+      <!-- Reviews (Right 6 cols) -->
+      <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">دیدگاه مشتریان نوشینو</h2>
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-warm-white border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">سارا محمدی — تهران</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">خرید تایید شده</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              «نسکافه گلد و کاپوچینو تورابیکا رو از نوشینو سفارش دادم؛ تاریخ انقضا کاملاً جدید بود و بسته‌بندی خیلی مرتب و شیک به دستم رسید.»
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-warm-white border border-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">امیرحسین رضایی — اصفهان</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">خرید عمده</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              «برای کافه‌مون بسته ۲۴ عددی ردبول و هایپ خریدیم. قیمت عمده بسیار مناسب بود و ارسال با باربری سر وقت انجام شد.»
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Featured Article (Left 6 cols) -->
+      <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">مقالات و راهنمای نوشیدنی</h2>
+        <article class="flex-1 bg-warm-white border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+          <div class="h-52 overflow-hidden bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDhoISSznDJXILiUpjZZOlujeP9YO2pc4NfA32XbVFNqSrYcWFOpFAG04ljv1eABv2Km0slNyZ3oOGJgVOwYTfrdQDdXabWZgFfbn2hhf-FoPGNOFHVMPiKXov8zbgwLaRjpon7XL0l-Q8r3zggSjZjNmLQM7j4PGUHnmhetlaVTi_m-NSlDpVkb3GJSb_VpjrCa2iUKve-uRMz5MB0YhS6ns8lh5FVpk_s-C8jqGjKCPkKnr9sQDVoYGb" alt="راهنمای انتخاب و دم‌آوری قهوه" class="w-full h-full object-cover" data-stitch-original-src="5915833bf380a796===../../images/article_brew_guide.jpg">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary mb-gutter-xs">تفاوت قهوه گلد با اسپرسو فوری و روش درست آماده‌سازی</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                آشنایی با دمای استاندارد آب، نسبت پودر به آب و رازهای داشتن فوم غلیظ در خانه بدون دستگاه اسپرسوساز.
+              </p>
+            </div>
+            <button type="button" onclick="showToast(&#39;باز کردن مقاله کامل در وبلاگ نوشینو&#39;)" class="self-start font-label text-label-lg text-accent hover:text-accent-hover inline-flex items-center gap-gutter-xs">
+              <span data-design-text-token="label-lg">مطالعه راهنما</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Professional Footer -->
+  <footer id="footer" class="bg-primary text-on-primary pt-section pb-24">
+    <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-secondary">
+      <div class="md:col-span-2 flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary">NOOSHINO | نوشینو</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-surface-container-high max-w-prose">
+          «هر لحظه، یک طعم تازه» — فروشگاه تخصصی نوشیدنی‌های گرم، سرد و انرژی‌زا با تضمین اصالت کالا، ارسال سریع و فروش عمده در سراسر کشور.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-primary">دسترسی سریع</h3>
+        <a href="#products" class="font-body text-body-md text-surface-container-high hover:text-on-primary">فروشگاه محصولات</a>
+        <a href="#categories" class="font-body text-body-md text-surface-container-high hover:text-on-primary">دسته‌بندی‌ها</a>
+        <a href="#wholesale" class="font-body text-body-md text-surface-container-high hover:text-on-primary">سفارش عمده</a>
+        <a href="#articles" class="font-body text-body-md text-surface-container-high hover:text-on-primary">وبلاگ و راهنما</a>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-primary">تماس و پشتیبانی</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-surface-container-high tabular-nums">تلفن: ۰۲۱-۸۸۴۵۱۲۳۰</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-surface-container-high">تهران، خیابان ولیعصر، برج نوشینو</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-surface-container-high">پاسخگویی: همه‌روزه ۹ تا ۲۱</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-gutter-lg pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-surface-container-high">© ۱۴۰۵ تمامی حقوق برای فروشگاه اینترنتی نوشینو (NOOSHINO) محفوظ است.</p>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-surface-container-high">پرداخت امن از طریق درگاه زرین‌پال</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Shopping Cart Drawer -->
+  <div id="cart-drawer" hidden class="fixed inset-0 z-50 flex justify-end bg-on-surface/40">
+    <div class="w-full max-w-md bg-surface h-full flex flex-col justify-between p-gutter-lg shadow-xl border-r border-outline-variant">
+      <div class="flex items-center justify-between pb-gutter-md border-b border-outline-variant">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">سبد خرید شما</h2>
+        <button type="button" onclick="toggleCart(false)" aria-label="بستن سبد خرید" class="w-9 h-9 rounded-full bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div id="cart-items-list" class="flex-1 overflow-y-auto py-gutter-md flex flex-col gap-gutter-md">
+        <!-- Cart items injected by JS -->
+      </div>
+
+      <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <input id="coupon-input" type="text" placeholder="کد تخفیف (مثلاً NOOSHINO10)" class="flex-1 rounded-full bg-warm-white border-outline-variant text-body-md px-gutter-md py-2 focus:border-primary focus:ring-primary">
+          <button type="button" onclick="applyCoupon()" class="px-gutter-md py-2 rounded-full bg-secondary text-on-secondary font-label text-label-lg hover:bg-primary">اعمال</button>
+        </div>
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">مبلغ قابل پرداخت:</span>
+          <span id="cart-total" data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums">۰ تومان</span>
+        </div>
+        <button type="button" onclick="checkoutOrder()" class="w-full py-3 rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+          ادامه و پرداخت با زرین‌پال
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wholesale Inquiry Modal -->
+  <div id="wholesale-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-on-surface/40">
+    <div class="w-full max-w-lg bg-surface rounded-xl border border-outline-variant p-gutter-xl shadow-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">ثبت درخواست قیمت عمده</h2>
+        <button type="button" onclick="toggleWholesaleModal(false)" aria-label="بستن" class="w-9 h-9 rounded-full bg-surface-container-low text-primary flex items-center justify-center">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form onsubmit="submitWholesale(event)" class="flex flex-col gap-gutter-md">
+        <input type="text" required placeholder="نام و نام خانوادگی یا نام مجموعه" class="rounded-lg bg-warm-white border-outline-variant text-body-md px-gutter-md py-2.5">
+        <input type="tel" required placeholder="شماره تماس (مثلاً ۰۹۱۲۳۴۵۶۷۸۹)" class="rounded-lg bg-warm-white border-outline-variant text-body-md px-gutter-md py-2.5">
+        <textarea rows="3" required placeholder="نام محصولات و تعداد تقریبی مورد نیاز..." class="rounded-lg bg-warm-white border-outline-variant text-body-md px-gutter-md py-2.5"></textarea>
+        <button type="submit" class="w-full py-3 rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-secondary">ثبت درخواست استعلام</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- User Account Phone Login Modal -->
+  <div id="auth-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-on-surface/40">
+    <div class="w-full max-w-md bg-surface rounded-xl border border-outline-variant p-gutter-xl shadow-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">person</span>
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">ورود به حساب کاربری</h2>
+        </div>
+        <button type="button" onclick="toggleAuthModal(false)" aria-label="بستن" class="w-9 h-9 rounded-full bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Step 1: Phone Number -->
+      <form id="auth-phone-form" onsubmit="submitPhoneStep(event)" class="flex flex-col gap-gutter-md">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+          برای ورود یا ثبت‌نام در نوشینو، شماره موبایل خود را وارد کنید.
+        </p>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="auth-phone-input" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">شماره موبایل</label>
+          <input id="auth-phone-input" type="tel" dir="ltr" inputmode="numeric" pattern="09[0-9]{9}" maxlength="11" required placeholder="09123456789" class="rounded-lg bg-warm-white border-outline-variant text-body-md text-left px-gutter-md py-2.5 tabular-nums focus:border-primary focus:ring-primary">
+        </div>
+        <button type="submit" class="w-full py-3 rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-accent-hover transition-colors duration-state-change">
+          دریافت کد تایید
+        </button>
+      </form>
+
+      <!-- Step 2: OTP Verification -->
+      <form id="auth-otp-form" hidden onsubmit="submitOtpStep(event)" class="flex flex-col gap-gutter-md">
+        <p id="auth-otp-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant"></p>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="auth-otp-input" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">کد تایید ۵ رقمی</label>
+          <input id="auth-otp-input" type="text" dir="ltr" inputmode="numeric" maxlength="5" required placeholder="- - - - -" class="rounded-lg bg-warm-white border-outline-variant text-title-md text-center tracking-widest px-gutter-md py-2.5 tabular-nums focus:border-primary focus:ring-primary">
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="resetAuthStep()" class="px-gutter-lg py-3 rounded-full bg-warm-white border border-secondary text-primary font-label text-label-lg hover:bg-surface-container-low">
+            تغییر شماره
+          </button>
+          <button type="submit" class="flex-1 py-3 rounded-full bg-accent text-on-accent font-label text-label-lg hover:bg-accent-hover transition-colors duration-state-change">
+            تایید و ورود
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Subtle Toast Notification -->
+  <div id="toast-box" hidden class="fixed bottom-6 left-6 z-50 px-gutter-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg shadow-lg"></div>
+
+  <script data-stitch-original-script="e8fdfa23f7b86f0f===../../images/prod_nescafe_gold.jpg|||ad7cf99b68b92cc2===../../images/prod_torabika_cappuccino.jpg|||26bb9c763f79063a===../../images/prod_swiss_hot_chocolate.jpg|||0750f6fd056db269===../../images/prod_redbull_classic.jpg|||35c9e494d3d00269===../../images/prod_hype_energy.jpg|||aa7b229cbb87ec03===../../images/prod_iced_mocha_bottle.jpg">
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: "نسکافه گلد شیشه‌ای ۲۰۰ گرمی",
+        brand: "Nescafé",
+        category: "hot",
+        weight: "۲۰۰ گرم",
+        price: 460000,
+        discountPrice: 391000,
+        discountPercent: 15,
+        rating: "۴.۹",
+        stock: true,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrCQKZfHp4kT9OGbhB5-TqFfGA6tVtwEsWq9KTRHf0HQIzwQtqPfaCrNjY76OupP3XqDeUNAFGY4y8itFN4xvboRgK8W7x0sOOAuYEXadV3woz1YTZkPOn6S_2Q11hxmQGFOhOKMH6I5ILGe0u2HX1_BdLCaxfBLt6MCQRoVJal8AgV5Km_cV5SQqgTf2jLRKyJ2fKjj7Zm4XnqarV1aStEm6h5p6m_A2Il1JbLjwWYW-98TmW_PhE2db0MF"
+      },
+      {
+        id: 2,
+        name: "کاپوچینو تورابیکا بسته ۲۰ عددی",
+        brand: "Torabika",
+        category: "hot",
+        weight: "۵۰۰ گرم (۲۰ ساشه)",
+        price: 285000,
+        discountPrice: 245000,
+        discountPercent: 14,
+        rating: "۴.۸",
+        stock: true,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDSofF6l91UAaW4nf-y4O9iZ4k3rIi1PoKOQSHwAVNz-7cSqd1m_tpc2r65xo0DiYGL7YehrkNmFB0kSZD9T96KptjY5zmytDQuc7mYHKyinjB4YkcaiKn3nivZgWA_M7EHFr4EiH6xaQK66gIvBcBorrFnX7LxAQ7nMgGi29dEqSNFvtmJpfUjLlgKA-P02Rgryzj_RrdRyC1HUzmkOr4fZVBXw1F6BboocsStLn788rJ9zSDaKQvFR9bdg-_hUCrS"
+      },
+      {
+        id: 3,
+        name: "هات‌چاکلت کلاسیک سوئیس میس",
+        brand: "Swiss Miss",
+        category: "hot",
+        weight: "۳۵۰ گرم",
+        price: 340000,
+        discountPrice: 340000,
+        discountPercent: 0,
+        rating: "۴.۷",
+        stock: true,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBndJJCfSxZ7PsVQEFqDLceKcr7t9WZzaOoran4eNNJOx264gkqbO0hsmZq7DwvxGKwG2pQzJWKghHXa46e-_6DeCu31f5aRHRoiRQs9WIc8qfM4YnGJb_EdDNOXa6xDhl3EtfIM4wt3-MzIpHp73H64MvKYo0LDrnb3Yvke0zWsw7JV8p6lGUFOln2R8ekywqouW90jgkWl_EJtKzCZR3IUT2BsutT6KdR7ZAP34jHVJ3eSF7Y3oWdQHdSfJFvLUKd"
+      },
+      {
+        id: 4,
+        name: "نوشیدنی انرژی‌زا ردبول کلاسیک",
+        brand: "Red Bull",
+        category: "energy",
+        weight: "۲۵۰ میلی‌لیتر",
+        price: 115000,
+        discountPrice: 98000,
+        discountPercent: 15,
+        rating: "۴.۹",
+        stock: true,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrClKAPD6zT-1XWcKip7dN7ndhBomhUQMMnLgkLM0G_YvoKGxkTap54ZKOv_q7TS_5swfMqMvJTa9loMpU6PnI8Oi2mKJsGMO5ioJPYbj_chg5gH02qNzZ6cHr-OhXONDQGhr7LSDqb0tNwTqF9DyJO1_FyXhc0t3RNsXMY50pRD0yXJKTtSyGUJrnZuYtNjaWYS1JvYHXW5_CZa9aIGMcN76lgPxiE-XT-8ibolRBt9YkH6d0-UJJubvjQp3d0e"
+      },
+      {
+        id: 5,
+        name: "نوشیدنی انرژی‌زا هایپ مشکی MFP",
+        brand: "Hype",
+        category: "energy",
+        weight: "۲۵۰ میلی‌لیتر",
+        price: 78000,
+        discountPrice: 69000,
+        discountPercent: 12,
+        rating: "۴.۶",
+        stock: true,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrCLr8vpUB9g_vNOpWhOQz7P04DUQvjV_Uic_ALHOQQTltWWVFL3a31vm_pYLpiBPzBqQemfbuETxVfvdKpNh5zcKqsWDNqmQNEEi4Sq7MKaLSY3ijaV_m07YTDR_wXMrOzJr6wCXLwAdLLdLUE7yMjC3kcMQ5rsf2fS8NCyyOpzmngObAqFhu_NzWp_oXBDhy3FMFbJBJM-1yp704J0Cz2b6fGKa-unXHKqs5qbqhCw9AGcVztys3_wRbI"
+      },
+      {
+        id: 6,
+        name: "آیس موکا بطری شیشه‌ای آماده",
+        brand: "Lavazza",
+        category: "cold",
+        weight: "۲۷۵ میلی‌لیتر",
+        price: 145000,
+        discountPrice: 129000,
+        discountPercent: 11,
+        rating: "۴.۸",
+        stock: true,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDrk7UjpAXj2XCybFFRqGxjR7M7ndvGDpkqixBzbVdwA6bnESTbvjNRtELgWWYdfiLoGQsq8SkFbquq7CS8HjYQYEpLOV6f1h7qqYFtdGsUcYWt7xEk9dKh91dIaBxaNHQPa1Jxmqyb5lTPD9Ct431yYax1ES5ZXbKyJ3AcsQggRshbKYX_bWUDGbUGGSIMDwcBOrKLHNJHXy_C8DZuCPNVkEjbJHV_N1ZTtj-iGPdAA3FnK2tyB_2oYR_GbIl0Gw"
+      }
+    ];
+
+    let activeFilter = "all";
+    let couponApplied = false;
+    let cart = [
+      { ...PRODUCTS[0], qty: 1 },
+      { ...PRODUCTS[3], qty: 1 }
+    ];
+
+    function formatToman(num) {
+      return num.toLocaleString("fa-IR") + " تومان";
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("product-grid");
+      const filtered = PRODUCTS.filter(p => {
+        if (activeFilter === "all") return true;
+        if (activeFilter === "discount") return p.discountPercent > 0;
+        return p.category === activeFilter;
+      });
+
+      grid.innerHTML = filtered.map(p => `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="group h-full bg-warm-white border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md transition-transform duration-surface-enter hover:-translate-y-1 hover:shadow-md"
+        >
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary bg-surface-container-low px-gutter-sm py-1 rounded-full">${p.brand}</span>
+              ${p.discountPercent > 0
+                ? `<span data-design-text-token="label-sm" class="font-label text-label-sm text-on-accent bg-accent px-gutter-sm py-1 rounded-full tabular-nums">٪${p.discountPercent.toLocaleString("fa-IR")} تخفیف</span>`
+                : `<span data-design-text-token="label-sm" class="font-label text-label-sm text-on-success bg-success px-gutter-sm py-1 rounded-full">موجود</span>`
+              }
+            </header>
+
+            <div class="bg-surface-container-low rounded-lg p-gutter-md flex items-center justify-center h-52 overflow-hidden">
+              <img src="${p.image}" alt="${p.name}" class="w-44 h-44 object-contain transition-transform duration-surface-enter group-hover:scale-105">
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">${p.name}</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">${p.weight} • امتیاز ${p.rating}</p>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+            <div class="flex flex-col">
+              ${p.discountPercent > 0
+                ? `<span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant line-through tabular-nums">${formatToman(p.price)}</span>`
+                : ``
+              }
+              <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums">${formatToman(p.discountPrice)}</span>
+            </div>
+
+            <button
+              type="button"
+              onclick="addToCart(${p.id})"
+              class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-accent"
+            >
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg">خرید</span>
+            </button>
+          </footer>
+        </article>
+      `).join("");
+    }
+
+    function filterProducts(filter) {
+      activeFilter = filter;
+      document.querySelectorAll(".filter-tab").forEach(btn => {
+        const isActive = btn.dataset.filter === filter;
+        btn.className = isActive
+          ? "filter-tab px-gutter-md py-2 rounded-full bg-accent text-on-accent font-label text-label-lg transition-colors duration-state-change"
+          : "filter-tab px-gutter-md py-2 rounded-full bg-warm-white border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container";
+      });
+      renderProducts();
+      if (filter !== "all") {
+        document.getElementById("products").scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    function renderCart() {
+      const list = document.getElementById("cart-items-list");
+      const badgeText = document.getElementById("cart-count-text");
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      badgeText.textContent = totalCount.toLocaleString("fa-IR");
+
+      if (cart.length === 0) {
+        list.innerHTML = `<p class="font-body text-body-md text-on-surface-variant text-center py-8">سبد خرید شما در حال حاضر خالی است.</p>`;
+        document.getElementById("cart-total").textContent = "۰ تومان";
+        return;
+      }
+
+      list.innerHTML = cart.map(item => `
+        <div class="flex items-center justify-between gap-gutter-sm bg-warm-white border border-outline-variant rounded-lg p-gutter-sm">
+          <img src="${item.image}" alt="${item.name}" class="w-14 h-14 object-contain rounded-sm bg-surface-container-low">
+          <div class="flex-1 flex flex-col">
+            <span class="font-title text-title-md text-on-surface">${item.name}</span>
+            <span class="font-body text-body-md text-secondary tabular-nums">${formatToman(item.discountPrice)}</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="updateQty(${item.id}, -1)" class="w-7 h-7 rounded-full bg-surface-container-low text-primary font-label">-</button>
+            <span class="font-label text-label-lg tabular-nums px-1">${item.qty.toLocaleString("fa-IR")}</span>
+            <button type="button" onclick="updateQty(${item.id}, 1)" class="w-7 h-7 rounded-full bg-surface-container-low text-primary font-label">+</button>
+          </div>
+        </div>
+      `).join("");
+
+      let total = cart.reduce((sum, item) => sum + item.discountPrice * item.qty, 0);
+      if (couponApplied) total = Math.round(total * 0.9);
+      document.getElementById("cart-total").textContent = formatToman(total);
+    }
+
+    function addToCart(id) {
+      const existing = cart.find(i => i.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        const prod = PRODUCTS.find(p => p.id === id);
+        if (prod) cart.push({ ...prod, qty: 1 });
+      }
+      renderCart();
+      showToast("محصول به سبد خرید اضافه شد");
+    }
+
+    function updateQty(id, delta) {
+      const idx = cart.findIndex(i => i.id === id);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      renderCart();
+    }
+
+    function applyCoupon() {
+      const val = document.getElementById("coupon-input").value.trim().toUpperCase();
+      if (val === "NOOSHINO10") {
+        couponApplied = true;
+        renderCart();
+        showToast("کد تخفیف ۱۰٪ با موفقیت اعمال شد");
+      } else {
+        showToast("کد تخفیف معتبر نیست (نمونه: NOOSHINO10)");
+      }
+    }
+
+    function checkoutOrder() {
+      if (cart.length === 0) return showToast("سبد خرید خالی است");
+      showToast("در حال اتصال به درگاه آزمایشی زرین‌پال...");
+      toggleCart(false);
+    }
+
+    function toggleCart(open) {
+      document.getElementById("cart-drawer").hidden = !open;
+    }
+
+    function toggleWholesaleModal(open) {
+      document.getElementById("wholesale-modal").hidden = !open;
+    }
+
+    function toggleAuthModal(open) {
+      document.getElementById("auth-modal").hidden = !open;
+      if (open) {
+        resetAuthStep();
+      }
+    }
+
+    function resetAuthStep() {
+      document.getElementById("auth-phone-form").hidden = false;
+      document.getElementById("auth-otp-form").hidden = true;
+    }
+
+    function submitPhoneStep(e) {
+      e.preventDefault();
+      const phone = document.getElementById("auth-phone-input").value.trim();
+      document.getElementById("auth-otp-subtitle").textContent = "کد تایید ۵ رقمی به شماره " + phone + " ارسال شد.";
+      document.getElementById("auth-phone-form").hidden = true;
+      document.getElementById("auth-otp-form").hidden = false;
+      showToast("کد تایید برای شماره شما ارسال شد");
+    }
+
+    function submitOtpStep(e) {
+      e.preventDefault();
+      toggleAuthModal(false);
+      showToast("به پنل کاربری نوشینو خوش آمدید");
+    }
+
+    function submitWholesale(e) {
+      e.preventDefault();
+      toggleWholesaleModal(false);
+      showToast("درخواست قیمت عمده شما با موفقیت ثبت شد");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast-box");
+      el.textContent = msg;
+      el.hidden = false;
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { el.hidden = true; }, 3000);
+    }
+
+    renderProducts();
+    renderCart();
+  </script>
+
+
+</body></html>

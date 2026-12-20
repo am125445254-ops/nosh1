@@ -54,3 +54,11 @@ npm run build
 ```bash
 npm run preview
 ```
+
+## انتشار روی GitHub Pages
+
+فایل `.github/workflows/deploy.yml` برای بیلد و انتشار خودکار پروژه آماده شده است. پس از پوش کردن پروژه در گیت‌هاب:
+
+1. در مخزن گیت‌هاب به مسیر **Settings → Pages** بروید.
+2. در بخش **Build and deployment → Source** گزینه **GitHub Actions** را انتخاب کنید.
+3. پس از اجرای خودکار Workflow در تب **Actions**، سایت بدون خطا روی آدرس GitHub Pages منتشر می‌شود.

@@ -57,6 +57,40 @@
   </head>
   <body class="bg-surface text-on-surface font-body antialiased min-h-screen">
     <div id="root"></div>
+    <script>
+      (function () {
+        function showBootError(msg) {
+          var root = document.getElementById('root');
+          if (!root || root.childElementCount > 0) return;
+          root.innerHTML =
+            '<div dir="rtl" style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#F8F5F0;color:#29170E;font-family:sans-serif;text-align:center;">' +
+            '<div style="max-width:440px;width:100%;background:#FFFFFF;border:1px solid #D7C3AD;border-radius:16px;padding:24px;box-shadow:0 4px 16px rgba(41,23,14,0.08);">' +
+            '<h1 style="margin:0 0 12px;font-size:20px;color:#493329;">خطا در بارگذاری سایت نوشینو</h1>' +
+            '<p style="margin:0 0 12px;font-size:14px;color:#594137;line-height:1.7;">لطفاً صفحه را رفرش کنید. اگر از گیت‌هاب پیجز استفاده می‌کنید، مطمئن شوید گزینه Source روی GitHub Actions تنظیم شده است.</p>' +
+            '<pre dir="ltr" style="margin:0;padding:10px;border-radius:8px;background:#FBEAE7;color:#A93834;font-size:12px;text-align:left;overflow:auto;white-space:pre-wrap;">' +
+            String(msg || 'Unknown error').replace(/[<>&]/g, function (c) {
+              return { '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c];
+            }) +
+            '</pre>' +
+            '</div></div>';
+        }
+        window.addEventListener(
+          'error',
+          function (e) {
+            var target = e.target;
+            if (target && target.tagName === 'SCRIPT') {
+              showBootError('Script failed to load: ' + (target.src || 'module'));
+            } else if (e.message) {
+              showBootError(e.message);
+            }
+          },
+          true
+        );
+        window.addEventListener('unhandledrejection', function (e) {
+          showBootError(e.reason && e.reason.message ? e.reason.message : String(e.reason));
+        });
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
     <noscript>
       <p>برای مشاهده فروشگاه نوشینو لطفاً جاوااسکریپت مرورگر خود را فعال کنید.</p>

@@ -30,13 +30,43 @@ const DEFAULT_CART: CartItem[] = [
   { ...PRODUCTS[3], qty: 1 },
 ];
 
-function loadFromStorage<T>(key: string, fallback: T): T {
+function loadCartFromStorage(): CartItem[] {
   try {
-    const raw = window.localStorage.getItem(key);
-    if (!raw) return fallback;
-    return JSON.parse(raw) as T;
+    const raw = window.localStorage.getItem(STORAGE_CART_KEY);
+    if (!raw) return DEFAULT_CART;
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return DEFAULT_CART;
+    const valid = parsed.filter(
+      (item): item is CartItem =>
+        Boolean(item) &&
+        typeof item === 'object' &&
+        typeof (item as CartItem).id === 'number' &&
+        typeof (item as CartItem).name === 'string' &&
+        typeof (item as CartItem).discountPrice === 'number' &&
+        typeof (item as CartItem).qty === 'number' &&
+        (item as CartItem).qty > 0
+    );
+    return valid;
   } catch {
-    return fallback;
+    return DEFAULT_CART;
+  }
+}
+
+function loadOrdersFromStorage(): SavedOrder[] {
+  try {
+    const raw = window.localStorage.getItem(STORAGE_ORDERS_KEY);
+    if (!raw) return [];
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter(
+      (order): order is SavedOrder =>
+        Boolean(order) &&
+        typeof order === 'object' &&
+        typeof (order as SavedOrder).id === 'string' &&
+        typeof (order as SavedOrder).total === 'number'
+    );
+  } catch {
+    return [];
   }
 }
 
@@ -46,15 +76,12 @@ export default function App() {
   const [activeBrand, setActiveBrand] = useState<string | null>(null);
   const [couponApplied, setCouponApplied] = useState(false);
 
-  const [cart, setCart] = useState<CartItem[]>(() =>
-    loadFromStorage<CartItem[]>(STORAGE_CART_KEY, DEFAULT_CART)
-  );
-  const [orders, setOrders] = useState<SavedOrder[]>(() =>
-    loadFromStorage<SavedOrder[]>(STORAGE_ORDERS_KEY, [])
-  );
+  const [cart, setCart] = useState<CartItem[]>(loadCartFromStorage);
+  const [orders, setOrders] = useState<SavedOrder[]>(loadOrdersFromStorage);
   const [userPhone, setUserPhone] = useState<string | null>(() => {
     try {
-      return window.localStorage.getItem(STORAGE_USER_KEY);
+      const value = window.localStorage.getItem(STORAGE_USER_KEY);
+      return value && value.trim() ? value : null;
     } catch {
       return null;
     }
@@ -131,6 +158,7 @@ export default function App() {
 
   // Update active header link on scroll
   useEffect(() => {
+    if (typeof IntersectionObserver === 'undefined') return;
     const sectionIds: NavSectionId[] = ['hero', 'products', 'wholesale', 'articles'];
     const observer = new IntersectionObserver(
       (entries) => {
